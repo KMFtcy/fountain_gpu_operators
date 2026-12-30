@@ -1,0 +1,13 @@
+[package]
+name = "fountain-engine-python"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[lib]
+name = "fountain_engine"
+crate-type = ["cdylib"]
+
+[dependencies]
+engine = { package = "fountain_engine", git = "https://github.com/shhyang/fountain_engine.git", rev = "bd84d12104e631a77b362a3350a3da1c63c5403f" }
+pyo3 = { version = "0.27", features = ["extension-module"] }
