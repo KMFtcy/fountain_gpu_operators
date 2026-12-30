@@ -1,0 +1,10 @@
+# Local Rust build and Python extension
+/target/
+/fountain_engine*.so
+/fountain_engine*.pyd
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
